@@ -1,0 +1,115 @@
+/* ตั้งค่าพื้นฐาน */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6; /* พื้นหลังสีเทาอ่อน */
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    color: #007bff; /* สีน้ำเงินสำหรับการช่วยเหลือ */
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+    font-size: 0.95em;
+}
+
+/* ส่วน Fieldset และ Legend */
+fieldset {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+legend {
+    font-weight: bold;
+    color: #007bff;
+    padding: 0 10px;
+    font-size: 1.1em;
+}
+
+/* การจัดกลุ่มฟอร์ม */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block; /* ทำให้ Label อยู่เหนือ Input */
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"], 
+input[type="tel"], 
+select, 
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* ทำให้ padding ไม่เพิ่มขนาดโดยรวมของ input */
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus, 
+input[type="tel"]:focus, 
+select:focus, 
+textarea:focus {
+    border-color: #007bff;
+    outline: none; /* ลบเส้นขอบสีฟ้าที่มากับ default focus */
+}
+
+textarea {
+    resize: vertical; /* อนุญาตให้ปรับขนาดแนวตั้งเท่านั้น */
+}
+
+/* Checkbox */
+.form-group input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+}
+
+.form-group input[type="checkbox"] + label {
+    display: inline;
+    font-weight: normal;
+}
+
+/* ปุ่ม Submit */
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745; /* สีเขียวสื่อถึงการดำเนินการ/สำเร็จ */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.submit-btn:hover {
+    background-color: #218838; /* สีเข้มขึ้นเมื่อเมาส์ชี้ */
+}

@@ -1,0 +1,196 @@
+/* 1. การตั้งค่าพื้นฐาน (Reset & Variables) */
+:root {
+    --primary-color: #9b6b8a;   /* สีหลัก (สีม่วง) */
+    --secondary-color: #2b1735; /* สีรอง (สีม่วงเข้ม) */
+    --text-color: #333;         /* สีตัวอักษร */
+    --bg-light: #f4f4f4;        /* สีพื้นหลังอ่อนๆ */
+    --white: #ffffff;
+    --accent-pink: #e91e8c;     /* สีชมพู */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Sarabun', sans-serif; /* ใช้ฟอนต์ Sarabun */
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* 2. Navigation Bar */
+.navbar {
+    background: var(--white);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+    transition: 0.3s;
+}
+
+/* 3. Hero Section */
+.hero {
+    height: 100vh; /* เต็มความสูงหน้าจอ */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #e8d5f2 0%, #d4e5f7 100%);
+    padding-top: 60px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* ทำรูปเป็นวงกลม */
+    object-fit: cover;
+    border: 5px solid var(--white);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    color: #333;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: var(--accent-pink);
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 10px 25px;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--secondary-color);
+}
+
+/* 4. General Sections */
+.section-padding {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: var(--accent-pink);
+}
+
+.text-center {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.bg-light {
+    background-color: var(--secondary-color);
+}
+
+/* 5. Skills Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.skill-card {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-weight: bold;
+    color: #e5d4e0;
+}
+
+/* 6. Footer */
+footer {
+    background: var(--accent-pink);
+    color: var(--white);
+    text-align: center;
+    padding: 40px 0;
+}
+
+.social-links a {
+    color: var(--white);
+    margin: 0 10px;
+    font-size: 1.1rem;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* 7. Mobile Responsive (สำหรับมือถือ) */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .nav-links {
+        display: none; /* ซ่อนเมนูบนมือถือแบบง่ายๆ */
+    }
+}

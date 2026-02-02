@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบฟอร์มจดหะเบียนข้อรับความช่วยเหลือ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #00bfff;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+        .section-title {
+            color: #9966cc;
+            font-size: 14px;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-left: 3px solid #9966cc;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-size: 12px;
+            margin-bottom: 5px;
+            color: #333;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 12px;
+            font-family: Arial, sans-serif;
+        }
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: #00bfff;
+            box-shadow: 0 0 5px rgba(0, 191, 255, 0.3);
+        }
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .form-row.full {
+            grid-template-columns: 1fr;
+        }
+        .checkbox-group {
+            margin-top: 15px;
+        }
+        .checkbox-group input[type="checkbox"] {
+            margin-right: 8px;
+        }
+        .checkbox-group label {
+            display: inline;
+            margin: 0;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #00cc66;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .submit-btn:hover {
+            background-color: #00aa55;
+        }
+    </style>
+</head>
+<body>
+    <link rel="stylesheet" href="g.css">
+    <div class="container">
+        <h1>แบบฟอร์มจดทะเบียนขอรับความช่วยเหลือผู้ประสบภัยพายุ</h1>
+        <p class="subtitle">โปรดกรอกข้อมูลตามความเป็นจริงเพื่อประโยชน์ในการพิจารณาความช่วยเหลือ</p>
+        
+
+        <form>
+            <!-- ข้อมูลส่วนตัว -->
+            <div class="section-title">ข้อมูลส่วนตัว</div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">ชื่อ-นามสกุล:</label>
+                    <input type="text" id="name" name="name" placeholder="สัตย์ การ">
+                </div>
+                <div class="form-group">
+                    <label for="id">เลขประจำตัวประชาชน:</label>
+                    <input type="text" id="id" name="id" placeholder="1234567890123">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="phone">เบอร์โทรศัพท์:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="7788960030">
+                </div>
+            </div>
+
+            <!-- ข้อมูลที่ต้องการขอความช่วยเหลือ -->
+            <div class="section-title">ข้อมูลที่อยู่และผลกระทบ</div>
+
+            <div class="form-group">
+                <label for="problem">ที่อยู่ปัจจุบันที่ประสบภัย:</label>
+                <textarea id="problem" name="problem" placeholder="บรรยายรายละเอียดปัญหา"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="category">จังหวัด:</label>
+                <input type="text" id="category" placeholder="นครสวรรค์  ">
+            </div>
+
+            <div class="form-group">
+                <label for="support-type">ระดับความรุนแรงของผลกระทบ:</label>
+                <select id="support-type" name="support-type">
+                    <option value="">โระดับความรุนแรงของผลกระทบ :</option>
+                    <option value="option1">เล็กน้อย</option>
+                    <option value="option2">ปานกลาง</option>
+                    <option value="option3">รุนแรง</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="note">ประเภทความช่วยเหลือที่ต้องการ:</label>
+                <textarea id="note" name="note" placeholder="ตัวอย่าง: อาหารแห้ง, น้ำดื่ม, ยารักษาโรค, เครื่องนุ่งห่ม, ถุงยังชีพ, การซ่อมแซมที่อยู่อาศัย"></textarea>
+            </div>
+
+            <!-- Checkbox -->
+            <div class="checkbox-group">
+                <input type="checkbox" id="agree" name="agree">
+                <label for="agree">ข้าพเจ้าขอรับรองว่าข้อมูลข้างต้นเป็นความจริง</label>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="submit-btn">ส่งข้อมูลลงทะเบียน</button>
+        </form>
+    </div>
+</body>
+</html>
